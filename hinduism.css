@@ -1,0 +1,88 @@
+   body {
+  font-family: 'Poppins', sans-serif;
+  background: white;
+  margin: 0;
+  
+}
+.nav-item:last-child .dropdown-menu{
+  left: auto;
+  right: 0;
+  position: absolute;
+}
+
+h1 {
+  text-align: center;
+  color: #d35400;
+  margin-top: 20px;
+}
+ .logo{
+  max-height: 100%;        
+  height: 48px;             
+  width: auto;             
+  display: flex;
+  float: left;
+  
+}
+
+.card {
+  display: flex;
+  flex-direction: row;  
+  align-items: stretch;
+  border: 2px solid #080808;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  background-color: #fff;
+  margin: 25px auto;
+  width: 80%;
+  max-width: 900px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 350px;
+  height: 100%;
+  object-fit: cover;
+  border-right: 2px solid #0c0c0c;
+  flex-shrink: 0;  /* 👈 image apna size maintain karegi */
+}
+
+.card-content {
+  padding: 25px 30px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left; /* 👈 content left aligned rahega */
+}
+
+.card-content h2 {
+  margin-top: 0;
+  color: #070707;
+  font-size: 1.6rem;
+}
+
+.card-content p {
+  color: #161515;
+  line-height: 1.6;
+  font-size: 1rem;
+  margin-top: 10px;
+}
+
+/* ✅ Responsive (mobile view ke liye) */
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column;
+  }
+  .card img {
+    width: 100%;
+    height: 220px;
+    border-right: none;
+    border-bottom: 2px solid #161615;
+  }
+}

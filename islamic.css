@@ -1,0 +1,90 @@
+ body {
+  font-family: 'Poppins', sans-serif;
+  background: white;
+  margin: 0;
+ 
+  
+}
+.logo{
+  max-height: 100%;        
+  height: 48px;             
+  width: auto;             
+  display: flex;
+  float: left;
+  
+}
+
+.nav-item:last-child .dropdown-menu{
+  left: auto;
+  right: 0;
+  position: absolute;
+}
+
+/* Make sure row items stretch equally */
+.row {
+  align-items: stretch;
+}
+
+/* Festival Card styling */
+.festival-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%; 
+}
+
+.festival-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.festival-card img {
+  height: 350px;
+  object-fit: cover;
+  width: 100%;
+  transition: transform 0.4s ease;
+}
+
+.festival-card:hover img {
+  transform: scale(1.05);
+}
+
+.festival-card .card-body {
+  background: #f9f9f9;
+  text-align: center;
+  padding: 20px;
+  flex-grow: 1; 
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.festival-card .card-title {
+  color: #0a0a0a;
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.festival-card .card-text {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* Optional spacing */
+.col-md-6 {
+  margin-bottom: 25px;
+}
+
+.custom{
+  border:1px solid black;
+}
+.custom:hover{
+  background-color: #0a0a0a;
+  color: white;
+}

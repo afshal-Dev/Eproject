@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="bookOrderform.css">
+<title>BookOrder</title>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+      <img src="Assests/photos/logoooo 22.png " class="logo"> <b>ICH Festivals</b> </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link " href="index.html"><b>Home</b></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html"><b>Aboutus</b></a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+           <b> Religions Festivals</b>
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="islamic.html"><b>Islamic Festival</b></a></li>
+            <li><a class="dropdown-item" href="hinduism.html"><b>Hinduism Festival</b></a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="Christianity.html"><b>Christianity Festival</b></a></li>
+          </ul>
+        </li>
+        
+        <li class="nav-item">
+          <a class="nav-link" href="gallery.html"><b>Gallery</b></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="books.html"><b>books</b></a>
+        </li>
+         <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          <b>MORE</b>
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="querieslink.html"><b>querieslink</b></a></li>
+            <li><a class="dropdown-item" href="contact.html"><b>Contact us</b></a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="sitemap.html"><b>sitemap</b></a></li>
+          </ul>
+        </li>
+        
+       
+    </div>
+  </div>
+  
+</nav>
+
+ <h2 class="main-heading"><b><u>Book Purchase Form</u></b></h2>
+
+  <!-- FORM SECTION -->
+  <section class="buyer-form">
+    <h3><b><u>Buyer Information</u></b></h3>
+    <form>
+      
+      <div class="form-row">
+        <div class="form-group">
+          <label>Full Name:</label>
+          <input type="text" placeholder="Enter your name" required pattern="[A-Za-z]{3,10}">
+        </div>
+
+        <div class="form-group">
+          <label>Email:</label>
+          <input type="email" placeholder="Enter your email"required pattern="[A-Za-z] {}">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Phone Number:</label>
+          <input type="tel" placeholder="Enter your phone"required pattern="{0,11}">
+        </div>
+
+        <div class="form-group">
+          <label>Payment Method:</label>
+          <select>
+            <option>Cash on Delivery</option>
+            <option>Debit/Credit Card</option>
+            </select>
+        </div>
+      </div>
+
+      <div class="form-group full-width">
+        <label>Address:</label>
+        <textarea rows="4" placeholder="Enter your address"></textarea>
+      </div>
+
+      <button type="submit">Order Place </button>
+    </form>
+  </section>
+
+  <!-- BOOKS SECTION -->
+  <section class="books">
+    <h3> <b><u>BOOKS</u></b></h3>
+
+    <div class="book-grid">
+
+      <!-- Islamic Books -->
+      <div class="book">
+        <img src="Assests/photos/50158635.jpg" alt="">
+        <h4>Once Upon an Eid</h4>
+        <p>Author: Aisha Saeed</p>
+        <p>Price: Rs. <span class="price">1200</span></p>
+        <label>Qty:</label>
+        <input type="number" class="qty" value="1" min="1">
+        <p>Total: Rs. <span class="total">1200</span></p>
+      </div>
+
+      <div class="book">
+        <img src="Assests/photos/story of the prophet.jpg" alt="">
+        <h4>Stories of the Prophets</h4>
+        <p>Author: Ibn Kathir</p>
+        <p>Price: Rs. <span class="price">1500</span></p>
+        <label>Qty:</label>
+        <input type="number" class="qty" value="1" min="1">
+        <p>Total: Rs. <span class="total">1500</span></p>
+      </div>
+
+      <!-- Hindu Books -->
+      <div class="book">
+        <img src="Assests/photos/bhagwan gita.jpg" alt="">
+        <h4>Bhagavad Gita</h4>
+        <p>Author: Vyasa</p>
+        <p>Price: Rs. <span class="price">1000</span></p>
+        <label>Qty:</label>
+        <input type="number" class="qty" value="1" min="1">
+        <p>Total: Rs. <span class="total">1000</span></p>
+      </div>
+
+      <div class="book">
+        <img src="Assests/photos/ramayana tales.jpg" alt="">
+        <h4>Ramayana Tales</h4>
+        <p>Author: Valmiki</p>
+        <p>Price: Rs. <span class="price">1100</span></p>
+        <label>Qty:</label>
+        <input type="number" class="qty" value="1" min="1">
+        <p>Total: Rs. <span class="total">1100</span></p>
+      </div>
+
+      <!-- Christian Books -->
+      <div class="book">
+        <img src="Assests/photos/holy bible.jpg" alt="">
+        <h4>Stories from the Bible</h4>
+        <p>Author: Thomas Nelson</p>
+        <p>Price: Rs. <span class="price">900</span></p>
+        <label>Qty:</label>
+        <input type="number" class="qty" value="1" min="1">
+        <p>Total: Rs. <span class="total">900</span></p>
+      </div>
+
+      <div class="book">
+        <img src="Assests/photos/jesus.jpg" alt="">
+        <h4>Jesus and His Miracles</h4>
+        <p>Author: Mary Jones</p>
+        <p>Price: Rs. <span class="price">950</span></p>
+        <label>Qty:</label>
+        <input type="number" class="qty" value="1" min="1">
+        <p>Total: Rs. <span class="total">950</span></p>
+      </div>
+
+    </div>
+  </section>
+
+ <script>
+  // Update total when quantity changes
+  const qtyInputs = document.querySelectorAll(".qty");
+  qtyInputs.forEach(input => {
+    input.addEventListener("input", () => {
+      const price = input.parentElement.querySelector(".price").textContent;
+      const total = input.parentElement.querySelector(".total");
+      total.textContent = price * input.value;
+    });
+  });
+
+  const form = document.querySelector("form");
+
+ 
+  form.addEventListener("keydown", function (event) {
+    if (event.key === "Enter") {
+      event.preventDefault(); 
+    }
+  });
+
+  
+  form.addEventListener("submit", function (event) {
+    event.preventDefault(); 
+
+    
+    if (form.checkValidity()) {
+      alert(" Your order has been placed successfully!");
+      form.reset(); 
+    } else {
+     
+      form.reportValidity();
+    }
+  });
+</script>
+
+
+   <!-- Footer -->
+<footer class="text-center text-lg-start bg-light text-muted">
+  <!-- Section: Social media -->
+  <section class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
+    
+  </section>
+
+  <!-- Section: Links  -->
+  <section>
+    <div class="container text-center text-md-start mt-5">
+      <div class="row mt-3">
+        <!-- About Section -->
+        <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mb-4">
+          <h6 class="text-uppercase fw-bold mb-4">
+            <i class="fas fa-gem me-3"></i><b>ICH FESTIVALS</b>
+          </h6>
+          <p>
+            Celebrating diversity through unity 🌍 <br>
+             Islamic Festivals: Ramadan, Eid-ul-Fitr <br>
+             Hindu Festivals: Diwali, Holi <br>
+             Christian Festivals: Christmas, Easter
+          </p>
+        </div>
+
+       <!-- Useful Links -->
+        <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mb-4">
+          <h6 class="text-uppercase fw-bold mb-4"><b>Useful Link</b></h6>
+          <p><a href="index.html" class="text-reset">Home</a></p>
+          <p><a href="sitemap.html" class="text-reset">Site Map</a></p>
+          <p><a href="gallery.html" class="text-reset">Gallery</a></p>
+          <p><a href="querieslink.html" class="text-reset">querieslink</a></p>
+          <p><a href="about.html" class="text-reset">Aboutus</a></p>
+          <p><a href="contact.html" class="text-reset">Contactus</a></p>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mb-md-0 mb-4">
+          <h6 class="text-uppercase fw-bold mb-4"><b>Contact</b></h6>
+          <p><i class="fas fa-home me-3"></i> Model Colony, Karachi, Pakistan</p>
+          <p><i class="fas fa-envelope me-3"></i> ichfestivals@gmail.com</p>
+          <p><i class="fas fa-phone me-3"></i> +92 300 1234567</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Copyright -->
+  <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+    © 2025 ICH Festivals | Designed by <strong> <i>Afshal Khan</i></strong>
+  </div>
+</footer>
+
+
+   
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+/* about us css */
+body {
+  
+    font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: white;
+  color: #333;
+}
+
+.nav-item:last-child .dropdown-menu{
+  left: auto;
+  right: 0;
+  position: absolute;
+  
+}
+.logo{
+  max-height: 100%;        
+  height: 48px;             
+  width: auto;             
+  display: flex;
+  float: left;
+  
+}
+/* Shared Section Styling */
+.about-section, .mission-section, .creator-section, .vision-section {
+  padding: 60px 10%;
+  
+}
+.about-section{
+  border:4px solid #19301e; 
+  margin-top: 20px;
+  margin-left: 50px;
+  margin-right: 50px;
+  
+  
+}
+.mission-section{
+  border:4px solid #19301e; 
+  margin-top: 20px;
+  margin-left: 50px;
+  margin-right: 50px;
+  
+}
+.creator-section{
+  border:4px solid #19301e; 
+  margin-top: 20px;
+  margin-left: 50px;
+  margin-right: 50px;
+  
+}
+.vision-section{
+  border:4px solid #19301e; 
+  margin-top: 20px;
+  margin-left: 50px;
+  margin-right: 50px;
+  
+}
+
+
+.about-container, .mission-container, .creator-container, .vision-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+/* Image Styling */
+.about-image img, .mission-image img, .creator-image img, .vision-image img {
+  width: 100%;
+  padding: 70px;
+  max-width: 500px;
+  border-radius: 5px;
+ 
+}
+
+/* Text Styling */
+.about-text, .mission-text, .creator-text, .vision-text {
+  flex: 1;
+}
+
+.about-text h2, .mission-text h2, .creator-text h2, .vision-text h2 {
+  font-size: 2rem;
+  color: #19301e;
+  margin-bottom: 10px;
+}
+
+/* Subtitle under About Us */
+.subtitle {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Paragraph Styling */
+.about-text p, .mission-text p, .creator-text p, .vision-text p {
+  font-size: 18px;
+  line-height: 1.9;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+/* Alternate layouts */
+.mission-container, .vision-container {
+  flex-direction: row-reverse;
+}
+
+/* Message Section */
+.message {
+  background-color: #747975;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 1.3rem;
+  font-style: italic;
+  margin-top: 40px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .about-container, .mission-container, .creator-container, .vision-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-image img, .mission-image img, .creator-image img, .vision-image img {
+    max-width: 100%;
+  }
+
+  .about-text p, .mission-text p, .creator-text p, .vision-text p {
+    font-size: 17px;
+    line-height: 1.8;
+  }
+}
